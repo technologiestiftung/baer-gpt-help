@@ -431,6 +431,8 @@ export const content = {
 	"faq.section4.a2.li6": "bis zu <strong>100 Dateien</strong> gleichzeitig.",
 	"faq.section4.a2.p3":
 		"Ist ein Dokument größer, können Sie es in mehrere Dateien aufteilen und einzeln hochladen.",
+	"faq.section4.a2.p4":
+		"Für Word-, Excel- und CSV-Dateien gelten zusätzlich Grenzen für den Umfang des Inhalts. Diese finden Sie in der Frage „Warum kann ich eine Datei nicht hochladen?“.",
 
 	"faq.section4.q3": "Warum dauert die Verarbeitung einer Datei länger?",
 	"faq.section4.a3.p1":
@@ -445,6 +447,23 @@ export const content = {
 	"faq.section4.a4.li3": "ob Ihre Internetverbindung stabil ist,",
 	"faq.section4.a4.li4": "ob die Datei bereits verarbeitet wird,",
 	"faq.section4.a4.li5": "ob eine Fehlermeldung angezeigt wird.",
+	"faq.section4.a4.p3":
+		"Bei Word-, Excel- und CSV-Dateien können außerdem die folgenden Fehlermeldungen erscheinen. PDF-Dateien sind davon nicht betroffen.",
+	"faq.section4.a4.h4.1": "Fehlermeldung „Zu viele Zellen in den Tabellen“",
+	"faq.section4.a4.p4":
+		"Word-, Excel- und CSV-Dateien dürfen insgesamt höchstens <strong>200.000 Tabellenzellen</strong> enthalten. Gezählt werden alle Tabellen und Tabellenblätter einer Datei zusammen. Eine Tabelle mit 20 Spalten darf also bis zu 10.000 Zeilen haben.",
+	"faq.section4.a4.p5": "Das können Sie tun:",
+	"faq.section4.a4.li6":
+		"Teilen Sie die Datei in mehrere kleinere Dateien auf, zum Beispiel ein Tabellenblatt pro Datei.",
+	"faq.section4.a4.li7":
+		"Entfernen Sie Tabellenblätter, Zeilen oder Spalten, die Sie für Ihre Fragen nicht benötigen.",
+	"faq.section4.a4.h4.2": "Fehlermeldung „Inhalt zu umfangreich“",
+	"faq.section4.a4.p6":
+		"Word- und Excel-Dateien sind komprimiert gespeichert. Der Inhalt einer Datei kann deshalb deutlich größer sein, als die Dateigröße vermuten lässt. BärGPT verarbeitet Dateien, deren Inhalt entpackt höchstens <strong>100 MB</strong> groß ist.",
+	"faq.section4.a4.li8":
+		"<strong>Word-Dateien:</strong> Speichern Sie das Dokument als PDF und laden Sie die PDF-Datei hoch, oder teilen Sie es in mehrere Dokumente auf.",
+	"faq.section4.a4.li9":
+		"<strong>Excel-Dateien:</strong> Teilen Sie die Datei in mehrere kleinere Dateien auf.",
 	"faq.section4.a4.p2": `Versuchen Sie den Upload anschließend erneut. Bleibt das Problem bestehen, wenden Sie sich mit der Fehlermeldung an <a class="underline underline-offset-6" href="mailto:support@baergpt.berlin">support@baergpt.berlin</a>.`,
 
 	"faq.section4.q5": "Wie stelle ich Fragen zu meinen Dokumenten?",
