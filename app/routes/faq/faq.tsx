@@ -484,7 +484,8 @@ export const faq = {
 									}}
 								/>
 							</ul>
-							<p>{content["faq.section4.a2.p3"]}</p>
+							<p className="mb-3">{content["faq.section4.a2.p3"]}</p>
+							<p>{content["faq.section4.a2.p4"]}</p>
 						</div>
 					),
 				},
@@ -508,6 +509,43 @@ export const faq = {
 								<li>{content["faq.section4.a4.li3"]}</li>
 								<li>{content["faq.section4.a4.li4"]}</li>
 								<li>{content["faq.section4.a4.li5"]}</li>
+							</ul>
+							<p className="mb-3">{content["faq.section4.a4.p3"]}</p>
+							<h4 className="text-base leading-6 font-semibold mb-2">
+								{content["faq.section4.a4.h4.1"]}
+							</h4>
+							<p
+								className="mb-3"
+								dangerouslySetInnerHTML={{
+									__html: content["faq.section4.a4.p4"],
+								}}
+							/>
+							<p className="mb-3">{content["faq.section4.a4.p5"]}</p>
+							<ul className="list-disc ml-6 text-base leading-6 font-normal mb-3">
+								<li>{content["faq.section4.a4.li6"]}</li>
+								<li>{content["faq.section4.a4.li7"]}</li>
+							</ul>
+							<h4 className="text-base leading-6 font-semibold mb-2">
+								{content["faq.section4.a4.h4.2"]}
+							</h4>
+							<p
+								className="mb-3"
+								dangerouslySetInnerHTML={{
+									__html: content["faq.section4.a4.p6"],
+								}}
+							/>
+							<p className="mb-3">{content["faq.section4.a4.p5"]}</p>
+							<ul className="list-disc ml-6 text-base leading-6 font-normal mb-3">
+								<li
+									dangerouslySetInnerHTML={{
+										__html: content["faq.section4.a4.li8"],
+									}}
+								/>
+								<li
+									dangerouslySetInnerHTML={{
+										__html: content["faq.section4.a4.li9"],
+									}}
+								/>
 							</ul>
 							<p
 								dangerouslySetInnerHTML={{
